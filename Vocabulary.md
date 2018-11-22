@@ -5,7 +5,6 @@ New words we learned.
  ### 11/21/18
 * Logbook
 * Embedding
-* Nashorn
 * Garbage
 * Rebranding
 
