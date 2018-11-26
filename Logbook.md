@@ -4,7 +4,7 @@
 
 * Planned
 
-Loic continued his search about create javascript interpreter.
+Loic : I continue my search about create javascript interpreter.
 
 * Done
 
