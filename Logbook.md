@@ -15,3 +15,11 @@ Loic : I continue my search about create javascript interpreter.
 Loic : Take decision. What will i exactly do for the web browser ?
 
 ## 12/05/18 ##
+
+* Planned
+
+Loic : Start to work on a Javascript engine.
+
+* Done
+
+Loic :
