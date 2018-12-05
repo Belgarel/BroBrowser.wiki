@@ -8,7 +8,7 @@ New words we learned.
 * Garbage
 * Rebranding
  ### 12/05/2018
-*To shrink
+* To shrink
 ## Lucas
 * 11/21/18
 ## Adrien
