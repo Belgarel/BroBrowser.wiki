@@ -7,7 +7,8 @@ New words we learned.
 * Embedding
 * Garbage
 * Rebranding
-
+ ### 12/05/2018
+*To shrink
 ## Lucas
 * 11/21/18
 ## Adrien
