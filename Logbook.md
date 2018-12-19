@@ -28,4 +28,12 @@ Loic :
 
 * Task planned for the next time
 
-Adrien: setting up a database for the cache (and cache policies) and using it properly
+## 12/19/18 ##
+
+Group: unified the project using one IDE, one github repository, yay ! Dylan imported his project in the github repository, and Adrien imported his code and made sure it worked there (but did not make a lot of progress code-wise).
+
+Adrien and Loïc settled on using CSV files to store informations instead of a database. Loïc started working on the CSV parsing.
+
+Lucas decided to code on Linux (a better environment in C), set up a virtual machine and started the project from scratch.
+
+Dylan is having algorithmic trouble navigating the DOM (Document Object Model). He solved some exceptions, but other exceptions were hiding underneath.
