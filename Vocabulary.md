@@ -1,6 +1,9 @@
 New words we learned.
 ## Dylan
-* 11/21/18
+ ### 11/21/18
+* TAG (an html element)
+ ### 12/16/18
+* Learn how to say "to make understand me"
 ## Loïc
  ### 11/21/18
 * Logbook
