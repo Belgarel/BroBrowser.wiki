@@ -37,3 +37,11 @@ Adrien and Loïc settled on using CSV files to store informations instead of a d
 Lucas decided to code on Linux (a better environment in C), set up a virtual machine and started the project from scratch.
 
 Dylan is having algorithmic trouble navigating the DOM (Document Object Model). He solved some exceptions, but other exceptions were hiding underneath.
+
+## 01/16/18 ##
+
+Adrien implemented the CSV "database" with Loic's support and started doing some tests to check that a ressource is on the drive instead of fetching it on the net.
+
+Dylan connected the parsing part of the code with the cache / url fetching.
+
+Loïc set up a small html page for the demo and search a simple way to implement javascript.
