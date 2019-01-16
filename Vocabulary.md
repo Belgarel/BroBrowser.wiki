@@ -14,4 +14,5 @@ New words we learned.
 ## Lucas
 * 11/21/18
 ## Adrien
-* 11/21/18
+### 16/01/18 
+* backlash (the symbol `\`)
