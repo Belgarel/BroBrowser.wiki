@@ -4,6 +4,9 @@ New words we learned.
 * TAG (an html element)
  ### 12/16/18
 * Learn how to say "to make understand me"
+ ### 01/30/19
+* Draft : it's a reflexion that we have with a first develop product or before a develop
+* loud : to speak loud ( high voice level )
 ## Loïc
  ### 11/21/18
 * Logbook
