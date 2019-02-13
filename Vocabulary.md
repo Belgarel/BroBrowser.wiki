@@ -20,5 +20,9 @@ New words we learned.
 ## Lucas
 * 11/21/18
 ## Adrien
-### 16/01/18 
+### 01/16/18 
 * backlash (the symbol `\`)
+### 01/30-ish/19
+* sing-song voice
+### 02/13/19
+* set aside
