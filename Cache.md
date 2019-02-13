@@ -14,6 +14,10 @@ A file is considered either **fresh** or **stale** . A stale file should of cour
 
 TODO: I still have to determine what browsers do with stale files, if they run a garbage collector of some kind instead of simply waiting for the user to require the ressource again, wether they adapt the policies to the user's behavior and so on.
 
+## Headers
+
+Browsers do not just read the file directly. The Http protocol joins metadata (headers) to the data itself (body). The java class URLConnection allows you to read the headers of a given URL (setup by the server).
+
 ## Links
 
 * https://pressidium.com/blog/2017/browser-cache-work/
