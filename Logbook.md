@@ -38,10 +38,14 @@ Lucas decided to code on Linux (a better environment in C), set up a virtual mac
 
 Dylan is having algorithmic trouble navigating the DOM (Document Object Model). He solved some exceptions, but other exceptions were hiding underneath.
 
-## 01/16/18 ##
+## 01/16/19 ##
 
 Adrien implemented the CSV "database" with Loic's support and started doing some tests to check that a ressource is on the drive instead of fetching it on the net.
 
 Dylan connected the parsing part of the code with the cache / url fetching.
 
 Loïc set up a small html page for the demo and search a simple way to implement javascript.
+
+## 02/13/19 ##
+
+Adrien added the possibility to write a line in the CSV "database" and began retrieving / parsing the HTML headers.
