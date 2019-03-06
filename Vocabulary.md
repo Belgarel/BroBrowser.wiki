@@ -7,6 +7,8 @@ New words we learned.
  ### 01/30/19
 * Draft : it's a reflexion that we have with a first develop product or before a develop
 * loud : to speak loud ( high voice level )
+ ### 03/06/19
+* Purpose : objective
 ## Loïc
  ### 11/21/18
 * Logbook
